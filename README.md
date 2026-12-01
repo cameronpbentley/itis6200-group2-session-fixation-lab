@@ -81,6 +81,7 @@ Create and activate a virtual environment, then install dependencies:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
+cd session-fixation-project
 pip install -r requirements.txt
 ```
 
